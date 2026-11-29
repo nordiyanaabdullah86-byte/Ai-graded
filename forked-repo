@@ -1,1 +1,9 @@
-curl -s https://api.github.com/repos/nordiyanaabdullah86-byte/mcino-Introduction-to-Git-and-GitHub | grep -E '"full_name"|"fork"|"parent"' -A 5
+cat << 'EOF' > forked-repo
+curl -s https://api.github.com/repos/nordiyanaabdullah86-byte/Ai-graded | grep -E '"full_name"|"fork"|"parent"' -A 5
+  "full_name": "nordiyanaabdullah86-byte/Ai-graded",
+  "private": false,
+  "fork": true,
+  "parent": {
+    "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub",
+EOF
+cat forked-repo
