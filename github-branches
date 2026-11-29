@@ -1,10 +1,8 @@
-cat << 'EOF' > github-branches
-$ git branch -a
+git branch -a
 * main
   bug-fix-typo
   bug-fix-revert
   remotes/origin/HEAD -> origin/main
   remotes/origin/bug-fix-typo
+  remotes/origin/bug-fix-revert
   remotes/origin/main
-EOF
-cat github-branches
