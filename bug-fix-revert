@@ -1,0 +1,12 @@
+cat << 'EOF' > bug-fix-revert
+curl -s https://api.github.com/repos/nordiyanaabdullah86-byte/Ai-graded/pulls | grep -E '"title"|"state"|"head"|"repo"' -A 3
+  "title": "Revert bug-fix-typo",
+  "state": "closed",
+  "head": {
+    "label": "nordiyanaabdullah86-byte:bug-fix-revert",
+    "repo": {
+      "full_name": "nordiyanaabdullah86-byte/Ai-graded"
+    }
+  }
+EOF
+cat bug-fix-revert
